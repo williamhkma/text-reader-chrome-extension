@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Text Reader – Natural TTS</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <div class="header">
+      <div class="logo">
+        <span class="flag">🇬🇧</span>
+        <div>
+      <div class="app-name">Text Reader</div>
+      <div class="app-subtitle">v1.3.5</div>
+        </div>
+      </div>
+      <div class="voice-badge" id="voice-badge">Loading voice...</div>
+    </div>
+
+    <!-- Main controls -->
+    <div class="controls">
+      <button class="ctrl-btn secondary" id="btn-rewind" title="Rewind 10s">
+        <svg viewBox="0 0 24 24"><path d="M12 5V1L7 6l5 5V7c3.31 0 6 2.69 6 6s-2.69 6-6 6-6-2.69-6-6H4c0 4.42 3.58 8 8 8s8-3.58 8-8-3.58-8-8-8z"/></svg>
+        <span>−10s</span>
+      </button>
+
+      <button class="ctrl-btn primary" id="btn-play">
+        <svg id="play-icon" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+      </button>
+
+      <button class="ctrl-btn secondary" id="btn-forward" title="Skip 10s">
+        <svg viewBox="0 0 24 24"><path d="M12 5V1l5 5-5 5V7c-3.31 0-6 2.69-6 6s2.69 6 6 6 6-2.69 6-6h2c0 4.42-3.58 8-8 8s-8-3.58-8-8 3.58-8 8-8z"/></svg>
+        <span>+10s</span>
+      </button>
+    </div>
+
+    <!-- Status -->
+    <div class="status-bar">
+      <div class="status-dot" id="status-dot"></div>
+      <span id="status-text">Ready</span>
+    </div>
+
+    <!-- Voice selection -->
+    <div class="voice-section">
+      <div class="section-label">Voice</div>
+      <div class="voice-controls">
+        <button class="voice-opt active" data-voice="british" title="British English">🇬🇧</button>
+        <button class="voice-opt" data-voice="american" title="American English">🇺🇸</button>
+        <button class="voice-opt" data-voice="australian" title="Australian English">🇺🇦</button>
+      </div>
+    </div>
+
+    <!-- Speed control -->
+    <div class="speed-section">
+      <div class="section-label">Reading Speed</div>
+      <div class="speed-controls">
+        <button class="speed-opt" data-speed="0.75">0.75×</button>
+        <button class="speed-opt active" data-speed="1.0">1×</button>
+        <button class="speed-opt" data-speed="1.25">1.25×</button>
+        <button class="speed-opt" data-speed="1.5">1.5×</button>
+        <button class="speed-opt" data-speed="1.75">1.75×</button>
+        <button class="speed-opt" data-speed="2.0">2×</button>
+      </div>
+    </div>
+
+    <!-- Divider -->
+    <div class="divider"></div>
+
+    <!-- Tips -->
+    <div class="tips">
+      <div class="tip">
+        <span class="tip-key">Alt+R</span>
+        <span>Toggle play/pause on any page</span>
+      </div>
+      <div class="tip">
+        <span class="tip-key">Select text</span>
+        <span>Read selected text aloud</span>
+      </div>
+      <div class="tip">
+        <span class="tip-key">Drag toolbar</span>
+        <span>Move the floating controls</span>
+      </div>
+    </div>
+
+    <!-- Show toolbar button -->
+    <button class="show-toolbar-btn" id="btn-show-toolbar">
+      Show Floating Toolbar
+    </button>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
